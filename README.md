@@ -20,7 +20,7 @@ and is unaware of its creation by design, delegating creation to rules container
 
 ## Requirements
 
-- PHP 8.1 - 8.5.
+- PHP 8.1 - 8.6.
 
 ## Installation
 
