@@ -2,7 +2,7 @@
 
 ## 2.1.1 under development
 
-- Chg #51: Change PHP version constraint to `8.1 - 8.5` (@vjik)
+- Chg #51, #57: Change PHP version constraint to `8.1 - 8.6` (@vjik)
 - Chg #56: Replace Psalm with PHPStan (@vjik)
 
 ## 2.1.0 March 07, 2024
