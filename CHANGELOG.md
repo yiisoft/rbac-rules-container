@@ -1,5 +1,9 @@
 # Yii RBAC Rules Container Change Log
 
+## 2.1.2 under development
+
+- no changes in this release.
+
 ## 2.1.1 December 28, 2026
 
 - Chg #51, #57: Change PHP version constraint to `8.1 - 8.6` (@vjik)
