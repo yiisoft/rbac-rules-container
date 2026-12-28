@@ -22,13 +22,12 @@ final class RulesContainer implements RuleFactoryInterface
     private Factory $factory;
 
     /**
-     * @var RuleInterface[]
-     * @psalm-var array<string,RuleInterface>
+     * @var array<string, RuleInterface>
      */
     private array $instances = [];
 
     /**
-     * @psalm-param array<string, mixed> $definitions
+     * @param array<string, mixed> $definitions
      *
      * @throws InvalidConfigException
      */
